@@ -46,3 +46,7 @@ To build a standalone app, run `build_g13.bat`. The result is in `dist\G13`.
 - Text does not yet appear on the G13's own screen.
 - Some games ignore simulated key presses. Many online games ban macros.
 - If a game runs as administrator, run this app as administrator too.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
