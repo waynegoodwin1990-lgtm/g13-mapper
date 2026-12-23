@@ -1,0 +1,13 @@
+# Personal settings: macros are stored as plain text, so keep them out of Git
+g13_config.json
+g13_sets/
+g13_before_restore.json
+g13_backup*.json
+g13_sheet_state.json
+g13_sheet_place.json
+g13_photo.png
+g13_layout.json
+__pycache__/
+build/
+dist/
+*.spec
